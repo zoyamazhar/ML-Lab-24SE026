@@ -1,0 +1,226 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLX General Car Estimate</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">OLX <span>CAR ESTIMATE</span></div>
+        <div class="nav-text">PAKISTAN USED CAR MARKET</div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Homepage Section -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">SMART CAR PRICE ESTIMATOR</p>
+
+                <h1>
+                    Find Your Car's<br>
+                    <span>Estimated Value.</span>
+                </h1>
+
+                <p class="intro">
+                    Your car has a value. Let's discover what it's worth!
+                </p>
+
+                <a href="#estimator" class="hero-button">
+                    Estimate Your Car
+                </a>
+
+            </div>
+
+            <!-- This picture NEVER changes -->
+
+            <div class="hero-image">
+
+                <img
+                    id="heroImage"
+                    src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200"
+                    alt="Luxury car showroom"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- Selected Car Section -->
+
+        <section class="showroom">
+
+            <p class="eyebrow">EXPLORE YOUR VEHICLE</p>
+
+            <h2>Your Car, Your Estimate.</h2>
+
+            <p class="section-intro">
+                Select your vehicle details to discover its estimated price.
+            </p>
+
+            <div class="selected-car-preview">
+
+                <img
+                    id="carImage"
+                    src=""
+                    alt="Selected car"
+                    style="display:none;"
+                >
+
+                <p id="imageMessage">
+                    Select a car brand and model to see its picture.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Car Form -->
+
+        <section class="panel" id="estimator">
+
+            <div class="panel-heading">
+
+                <h2>Car Details</h2>
+
+                <p>Enter the information below</p>
+
+            </div>
+
+
+            <form id="carForm">
+
+                <div class="grid">
+
+                    <label>
+                        Brand
+                        <select id="brand" required></select>
+                    </label>
+
+                    <label>
+                        Model
+                        <select id="model" required></select>
+                    </label>
+
+                    <label>
+                        Year
+                        <input id="year" type="number" required>
+                    </label>
+
+                    <label>
+                        Kilometres Driven
+                        <input
+                            id="km"
+                            type="number"
+                            min="0"
+                            step="1"
+                            placeholder="e.g. 85000"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Condition
+                        <select id="condition" required></select>
+                    </label>
+
+                    <label>
+                        Fuel Type
+                        <select id="fuel" required></select>
+                    </label>
+
+                    <label>
+                        Registered City
+                        <select id="city" required></select>
+                    </label>
+
+                    <label>
+                        Transaction Type
+                        <select id="transaction" required></select>
+                    </label>
+
+                </div>
+
+                <button id="predictButton" type="submit">
+                    Calculate Estimated Price →
+                </button>
+
+            </form>
+
+
+            <div id="message" role="status"></div>
+
+
+            <!-- Price Result -->
+
+            <div id="result" class="result" hidden>
+
+                <p class="result-heading">
+                    YOUR CAR'S ESTIMATED VALUE
+                </p>
+
+                <img
+                    id="resultCarImage"
+                    src=""
+                    alt="Selected car"
+                    class="result-car-image"
+                >
+
+                <h2 id="resultCarName"></h2>
+
+                <p id="resultCarDetails"></p>
+
+                <div class="price-box">
+
+                    <p>Estimated Market Price</p>
+
+                    <h2 id="priceLakh"></h2>
+
+                    <p id="pricePkr"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Notice -->
+
+        <section class="notice">
+
+            <p>
+                <strong>Important:</strong>
+                This is an educational estimate based on historical used-car listings.
+                Actual prices depend on maintenance, accident history, variant,
+                location and current market conditions.
+            </p>
+
+        </section>
+
+
+        <footer>
+
+            <p>OLX General Car Estimate | Pakistan</p>
+
+            <p>Smart Estimates. Better Decisions.</p>
+
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "model_type": "Multiple Linear Regression",
+  "target": "Price_lakh",
+  "target_unit": "Pakistani lakh rupees",
+  "features": [
+    "Year",
+    "KMs Driven",
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type"
+  ],
+  "numeric_features": [
+    "Year",
+    "KMs Driven"
+  ],
+  "categorical_features": [
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type"
+  ],
+  "dataset_file": "data/pakistan_used_cars_clean.csv",
+  "records_used": 20484,
+  "missing_km_handling": "Median imputation learned from the training data",
+  "target_transform": "log1p during training and expm1 for prediction; still uses Linear Regression",
+  "prediction_floor": 0,
+  "age_note": "Year is used directly. The dataset Age field follows Age = 2020 - Year, so no current-year calculation is performed."
+}

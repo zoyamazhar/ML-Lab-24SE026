@@ -1,0 +1,11 @@
+{
+  "records_total": 20484,
+  "training_records": 16387,
+  "testing_records": 4097,
+  "brands": 23,
+  "models": 303,
+  "test_mae_lakh": 2.751062139275703,
+  "test_rmse_lakh": 10.073600286578502,
+  "test_r2": 0.29945121780640593,
+  "note": "One 80/20 random split (random_state=42). This is a broad all-cars baseline; results vary by car category."
+}
